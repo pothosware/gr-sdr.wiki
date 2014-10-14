@@ -9,6 +9,7 @@ Help us name gr-sdr
 =====================================
 
 Is an SDR a family of hardware with ADC/DACs and RF frontends? or is it not an SDR until you combine it with a PC baseband processing? These philosophical questions have lead us to the search for a new and better name for this component. The following are a list of recent suggestions:
+TAKE A VOTE FOR THE NEW NAME: http://vote.pollcode.com/44681629
 
 * gr-sdr
 * gr-ad (analog/digital)
@@ -28,3 +29,4 @@ Is an SDR a family of hardware with ADC/DACs and RF frontends? or is it not an S
 * gr-spectral-punisher
 * gr-emf (electromagnetic field)
 * gr-hal (hardware abstraction layer)
+* gr-soapysdr
