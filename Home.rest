@@ -1,0 +1,30 @@
+gr-sdr is a vendor neutral SDR hardware support component for GNU Radio. gr-sdr does not itself include support for any specific hardware, instead it wraps the `SoapySDR interface`_.
+This will make it easy for GNU Radio developers to maintain the component,
+and vendors to continue updating modules and supporting new hardware.
+
+.. _`SoapySDR interface`: https://github.com/pothosware/SoapySDR/wiki
+
+=====================================
+Help us name gr-sdr
+=====================================
+
+Is an SDR a family of hardware with ADC/DACs and RF frontends? or is it not an SDR until you combine it with a PC baseband processing? These philosophical questions have lead us to the search for a new and better name for this component. The following are a list of recent suggestions:
+
+* gr-sdr
+* gr-ad (analog/digital)
+* gr-rf
+* gr-tx
+* gr-rx
+* gr-xcvr
+* gr-rxtx
+* gr-tranceiver
+* gr-rfe (RF frontend)
+* gr-radio
+* gr-hardware
+* gr-radiate
+* gr-ac (alternating current)
+* gr-wireless
+* gr-broadcast
+* gr-spectral-punisher
+* gr-emf (electromagnetic field)
+* gr-hal (hardware abstraction layer)
