@@ -30,3 +30,4 @@ TAKE A VOTE FOR THE NEW NAME: http://vote.pollcode.com/44681629
 * gr-emf (electromagnetic field)
 * gr-hal (hardware abstraction layer)
 * gr-soapysdr
+* gr-babel
