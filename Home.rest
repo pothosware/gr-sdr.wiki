@@ -1,8 +1,27 @@
-gr-sdr is a vendor neutral SDR hardware support component for GNU Radio. gr-sdr does not itself include support for any specific hardware, instead it wraps the `SoapySDR interface`_.
+=====================================
+Introducing GR-SDR
+=====================================
+
+The gr-sdr is a vendor neutral SDR hardware support component for GNU Radio. gr-sdr does not itself include support for any specific hardware, instead it wraps the `SoapySDR interface`_.
 This will make it easy for GNU Radio developers to maintain the component,
 and vendors to continue updating modules and supporting new hardware.
 
 .. _`SoapySDR interface`: https://github.com/pothosware/SoapySDR/wiki
+
+-------------------------------------
+Project goals
+-------------------------------------
+
+* Support as much functionality as possible through a GNU Radio interface
+* Create a stable component that can be easily merged into GNU Radio
+
+-------------------------------------
+Looking for volunteers
+-------------------------------------
+
+Help of polish-off and test this GNU Radio component.
+
+* https://github.com/pothosware/gr-sdr/issues
 
 =====================================
 Help us name gr-sdr
