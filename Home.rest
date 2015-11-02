@@ -1,4 +1,10 @@
 =====================================
+Recommendation of GrOsmoSDR
+=====================================
+
+SoapySDR should now be supported by GrOsmoSDR source and sink blocks. So I have been recommending that people use GrOsmoSDR for GNU Radio support now. Its easier since someone else is maintaining GrOsmoSDR. :-)
+
+=====================================
 Introducing GR-SDR
 =====================================
 
